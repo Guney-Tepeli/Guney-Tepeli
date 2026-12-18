@@ -1,8 +1,8 @@
 ### Güney Tepeli
 
-Computer Engineering student at Istanbul Bilgi University.
-I build backends and AI integrations. Co-founder and developer at
-[NeuraWeb](https://www.neuraweb.com.tr), a voice-AI reservation platform.
+Computer engineering student, interested in AI systems and how to build them reliably.
+Co-founder and developer at [NeuraWeb](https://www.neuraweb.com.tr), building voice AI agents
+that answer calls and handle bookings for businesses.
 
 **Projects**
 
