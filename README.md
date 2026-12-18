@@ -2,7 +2,7 @@
 
 Computer Engineering student at Istanbul Bilgi University.
 I build backends and AI integrations. Co-founder and developer at
-[NeuraWeb](https://neura-web-website.vercel.app), a voice-AI reservation platform.
+[NeuraWeb](https://www.neuraweb.com.tr), a voice-AI reservation platform.
 
 **Projects**
 
