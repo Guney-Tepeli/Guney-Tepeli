@@ -8,7 +8,7 @@ I build backends and AI integrations. Co-founder and developer at
 
 - [QRest](https://github.com/qrest-app/QRest): hotel guest request platform with AI triage
 - [Child-Speech](https://github.com/child-stuttering-detection/Child-Speech): stuttering detection in child speech
-- [AI image detection](https://github.com/ai-image-detection-vlm/cmpe460-ai-image-detection): detecting AI-generated images with CLIP and SigLIP
+- [AI image detection](https://github.com/ai-image-detection-vlm/ai-image-detection): detecting AI-generated images with CLIP and SigLIP
 - [gemini-delegation-for-claude-code](https://github.com/Guney-Tepeli/gemini-delegation-for-claude-code): offloads large-context work from Claude Code to Gemini
 - [BIST50 Correlation Analysis](https://github.com/Guney-Tepeli/Bist50-Correlation-Analysis): stock correlation and diversification risk
 - [Rendez-Vous](https://github.com/Guney-Tepeli/Rendez-Vous): French course in the browser, A1 to B1
